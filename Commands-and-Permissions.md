@@ -7,7 +7,7 @@ The main command is `/instantportal` with the alias `/inp`.
 | Command | Description |
 |---------|-------------|
 | `/instantportal on` | Enable instant portal teleportation |
-| `/instantportal off` | Disable — players use vanilla delay |
+| `/instantportal off` | Disable - players use vanilla delay |
 | `/instantportal reload` | Reload `config.yml` without restarting |
 | `/instantportal status` | Show current state (enabled/disabled, delay, pre-load) |
 
@@ -48,7 +48,7 @@ Grant admin access to a specific player:
 /lp user <player> permission set instantnetherportals.admin true
 ```
 
-Grant both to OPs only (default behaviour — no changes needed):
+Grant both to OPs only (default behaviour - no changes needed):
 
 ```
 /lp group default permission set instantnetherportals.use true

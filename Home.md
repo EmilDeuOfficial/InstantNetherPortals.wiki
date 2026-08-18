@@ -6,7 +6,7 @@ Welcome to the **InstantNetherPortals** wiki. Use the sidebar to navigate betwee
 
 ## What is InstantNetherPortals?
 
-InstantNetherPortals is a lightweight [Paper](https://papermc.io/) plugin that makes Nether portal teleportation instant in both directions — no more standing in the portal for 4 seconds.
+InstantNetherPortals is a lightweight [Paper](https://papermc.io/) plugin that makes Nether portal teleportation instant in both directions - no more standing in the portal for 4 seconds.
 
 - **Overworld → Nether:** instant
 - **Nether → Overworld:** instant
@@ -20,7 +20,7 @@ InstantNetherPortals is a lightweight [Paper](https://papermc.io/) plugin that m
 1. Drop `InstantNetherPortals_v1.x_1.21.8.jar` into your `plugins/` folder
 2. Start (or restart) the server
 3. Grant the permission `instantnetherportals.use` to players
-4. Done — portals teleport immediately
+4. Done - portals teleport immediately
 
 To disable the plugin temporarily without restarting:
 

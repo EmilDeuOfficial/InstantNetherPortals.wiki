@@ -2,7 +2,7 @@
 
 ## The problem
 
-When a player teleports through a Nether portal, Minecraft needs to load (and sometimes generate) the destination chunks before placing the player there. If those chunks are not already in memory, the server pauses to load them — causing a visible freeze or lag spike for everyone on the server.
+When a player teleports through a Nether portal, Minecraft needs to load (and sometimes generate) the destination chunks before placing the player there. If those chunks are not already in memory, the server pauses to load them - causing a visible freeze or lag spike for everyone on the server.
 
 With instant teleportation this problem is worse: the player arrives immediately, giving the server no time to prepare.
 
@@ -16,7 +16,7 @@ Every second, InstantNetherPortals checks each online player's position. If a Ne
 2. Destination coordinates calculated (`× 8` OW→Nether, `÷ 8` Nether→OW)
 3. A 17×17 chunk area around the destination is loaded and pinned in memory
 4. Chunks stay loaded for 60 seconds
-5. Player teleports into already-loaded chunks — no freeze
+5. Player teleports into already-loaded chunks - no freeze
 
 ---
 
@@ -45,6 +45,6 @@ Minecraft's portal-linking algorithm searches up to 128 blocks in each direction
 
 ## Performance notes
 
-- Only loaded chunks are scanned for portal blocks — unloaded chunks are skipped to avoid synchronous disk reads.
+- Only loaded chunks are scanned for portal blocks - unloaded chunks are skipped to avoid synchronous disk reads.
 - The movement threshold prevents re-triggering when the player has barely moved since the last pre-load.
 - `addPluginChunkTicket` queues generation asynchronously and pins the chunk; it is a no-op if the chunk is already loaded.

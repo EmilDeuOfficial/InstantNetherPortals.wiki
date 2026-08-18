@@ -73,4 +73,4 @@ A larger radius triggers pre-loading earlier (more warning time) but scans more 
 
 ## Applying changes
 
-Run `/instantportal reload` after editing the file — no server restart needed.
+Run `/instantportal reload` after editing the file - no server restart needed.

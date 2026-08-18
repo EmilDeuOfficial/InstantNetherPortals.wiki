@@ -1,6 +1,6 @@
 # FAQ
 
-## Portals still have a delay — what's wrong?
+## Portals still have a delay - what's wrong?
 
 **Check permissions.** Players need `instantnetherportals.use` to benefit from instant teleportation. Without it, the vanilla 4-second delay applies regardless of the `enabled` setting.
 
@@ -16,7 +16,7 @@
 
 ---
 
-## Only one direction is instant — the other still has a delay
+## Only one direction is instant - the other still has a delay
 
 This should not happen with v1.6 or later. Earlier versions had a bug where Nether → Overworld did not work due to a Paper 1.21.8 internal refactor.
 
