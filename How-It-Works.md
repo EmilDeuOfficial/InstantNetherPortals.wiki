@@ -8,7 +8,7 @@ Vanilla Minecraft makes players stand inside a Nether portal for 80 ticks (4 sec
 
 ## What the plugin does
 
-InstantNetherPortals listens for `PlayerPortalEvent` and, every tick while a player stands in a portal, advances the internal counter to just below the threshold needed to trigger teleportation. On the next game tick, Minecraft sees the counter has reached the target and fires the teleport normally.
+InstantNetherPortals checks every tick whether a player stands in a portal and, while they do, advances the internal counter to just below the threshold needed to trigger teleportation. On the next game tick, Minecraft sees the counter has reached the target and fires the teleport normally.
 
 This means:
 - No custom teleportation code - vanilla handles the actual dimension switch
@@ -17,9 +17,9 @@ This means:
 
 ---
 
-## Paper 1.21.8: PortalProcessor
+## PortalProcessor (Paper 1.21.2 and newer, including 26.x)
 
-In Paper 1.21.8, Mojang refactored portal handling. The portal timer (`portalTime`) was moved **out of** the `Entity` class and into a new `PortalProcessor` object stored as `Entity.portalProcess`.
+Since Minecraft 1.21.2, Mojang refactored portal handling. The portal timer (`portalTime`) was moved **out of** the `Entity` class and into a new `PortalProcessor` object stored as `Entity.portalProcess`.
 
 InstantNetherPortals uses Java reflection to access this field at runtime:
 

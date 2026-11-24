@@ -4,10 +4,10 @@
 
 | Requirement | Version |
 |---|---|
-| Server software | **Paper 1.21.8** |
-| Java | **21 or higher** |
+| Server software | **Paper 26.1 to 26.3** or **Paper 1.21 to 1.21.11** |
+| Java | **25 or higher** for Paper 26.x, **21 or higher** for Paper 1.21.x |
 
-Purpur is also compatible. Spigot and Folia are **not** supported.
+Purpur is also compatible. Folia is not supported. On Spigot the plugin loads, but portals keep the vanilla delay.
 
 ---
 
@@ -15,7 +15,7 @@ Purpur is also compatible. Spigot and Folia are **not** supported.
 
 ### 1. Download the JAR
 
-Download the latest `InstantNetherPortals_v1.x_1.21.8.jar` from the [Releases page](https://github.com/EmilDeuOfficial/InstantNetherPortals/releases).
+Download the latest `InstantNetherPortals_x.x_26.x.jar` (Paper 26.x) or `InstantNetherPortals_x.x_1.21.x.jar` (Paper 1.21.x) from the [Releases page](https://github.com/EmilDeuOfficial/InstantNetherPortals/releases).
 
 ### 2. Place in plugins folder
 
@@ -24,7 +24,7 @@ Copy the JAR into your server's `plugins/` directory:
 ```
 server/
 └── plugins/
-    └── InstantNetherPortals_v1.x_1.21.8.jar   ← here
+    └── InstantNetherPortals_x.x_26.x.jar   <- here
 ```
 
 ### 3. Start the server

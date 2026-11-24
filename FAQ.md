@@ -42,7 +42,7 @@ If spikes persist, your server may need more RAM or the destination area may nee
 
 ## Does this work on Spigot?
 
-No. InstantNetherPortals uses Paper-specific APIs and NMS reflection that are not available on Spigot.
+The plugin loads on Spigot, but instant portals need Paper-specific NMS reflection, so portals keep the vanilla delay there. Chunk pre-loading still works in basic async mode.
 
 ---
 

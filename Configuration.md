@@ -9,6 +9,7 @@ InstantNetherPortals is configured via `plugins/InstantNetherPortals/config.yml`
 ## Default config.yml
 
 ```yaml
+language: en
 enabled: true
 teleport-delay: 0
 
@@ -20,6 +21,16 @@ chunk-preload:
 ---
 
 ## Options
+
+### `language`
+
+| Value | Default |
+|-------|---------|
+| `en`, `de`, `ru`, `es`, `fr`, `ja`, `zh` | `en` |
+
+Language of the command messages. A custom file at `plugins/InstantNetherPortals/lang/messages_<code>.yml` overrides the bundled one. Unknown codes fall back to English.
+
+---
 
 ### `enabled`
 
